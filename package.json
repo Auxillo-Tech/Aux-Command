@@ -33,7 +33,7 @@
     "basic-ftp": "6.2.6",
     "electron-updater": "6.8.11",
     "openpgp": "6.3.2",
-    "ssh2": "1.17.0",
+    "ssh2": "2.0.0",
     "ws": "^8.22.2"
   },
   "devDependencies": {
